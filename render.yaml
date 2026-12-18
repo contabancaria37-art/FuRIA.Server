@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: discord-furia-server
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: FuriaServer__ServerName
+        value: FuRIA
